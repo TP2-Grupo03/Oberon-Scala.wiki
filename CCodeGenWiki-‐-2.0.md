@@ -42,11 +42,11 @@
                 2.0
             </td>
             <td>
-- Revisar a tradução de `for statements` e resolver os testes `pgNormal` e `pgNew`; <br> 
-- Revisar a tradução de parênteses e resolver o teste Progressão aritmética; <br> 
+- Revisar a tradução de 'for statements' e resolver os testes 'pgNormal' e 'pgNew'; <br> 
+- Revisar a tradução de parênteses e resolver o teste de progressão aritmética; <br> 
 - Implementar a atribuição de ponteiros; <br> 
 - Implementar a tradução de funções lambda; <br> 
-- Adicionar códigos em C para testes (alguns testes não têm o código em C para comparar). <br> 
+- Adicionar códigos em C para testes (alguns testes não possuem o código em C para comparação). <br> 
             </td>
             <td>
                 Lurian Correia Lima (222005395) <br> Marcus Emanuel Carvalho Tenedini de Freitas (222025960) <br> Laryssa de Oliveira Ferreira (222005386) <br> João Davi Ribeiro Tavares Leite (222001322) <br> Tiago Cabral de Faria (160146712) <br> Victor de Andrade (222001378)
