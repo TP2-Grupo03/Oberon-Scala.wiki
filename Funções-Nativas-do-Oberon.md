@@ -15,3 +15,39 @@ Depois, adicionar os _cases_ a serem implementados.
 ```sh
 #include <math.h>
 ```
+
+Como exemplo, abaixo temos uma função que retorna o valor absoluto de um número em Oberon e, na sequência, sua tradução em C:
+
+```sh
+MODULE ABSTest;
+
+VAR
+  x : INTEGER;
+  y : INTEGER;
+  z : INTEGER;
+
+BEGIN
+  x := -10;
+  y := ABS(x);
+  z := ABS(y)
+END
+END ABSTest.
+```
+
+Descrição: _Teste em Oberon de uma função que retorna o valor absoluto de um número_
+
+```sh
+#include <math.h>
+#include <stdio.h>
+#include <stdbool.h>
+
+int x, y, z;
+
+int main() {
+    x = -10;
+    y = abs(x);
+    z = abs(y);
+}
+```
+
+Descrição: _Tradução em C que retorna o valor absoluto de um número_
