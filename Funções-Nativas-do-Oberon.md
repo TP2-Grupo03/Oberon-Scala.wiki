@@ -5,3 +5,5 @@ A tradução para a Linguagem C é bem direta! Basta irmos na função que gera 
 ```sh
 def genExp(exp: Expression): String = {...}
 ```
+
+Depois, adicionar os _cases_ a serem implementados.
