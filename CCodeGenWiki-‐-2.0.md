@@ -42,7 +42,7 @@
                 2.0
             </td>
             <td>
-- Revisão da tradução de 'for statements' e resolvendo os testes 'pgNormal' e 'pgNew'; <br> 
+- Revisando a tradução de 'for statements' e resolvendo os testes 'pgNormal' e 'pgNew'; <br> 
 - Revisando a tradução de parênteses e resolvendo o teste de progressão aritmética; <br> 
 - Implementando a atribuição de ponteiros; <br> 
 - Implementando a tradução de funções lambda; <br> 
