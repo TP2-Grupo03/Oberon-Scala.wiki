@@ -47,3 +47,43 @@ int main() {
     z = abs(y);
 }
 ```
+
+No caso de variáveis tipo _float_ em C, faz-se necessário a realização de um "typecasting" para tranformar uma variável do tipo _int_ para o tipo _float_. Podemos verificar essa questão no exemplo abaixo:
+
+
+```sh
+MODULE FLTTest;
+
+VAR
+  x : INTEGER;
+  y : REAL;
+  z : REAL;
+  w : INTEGER;
+
+BEGIN
+  w := 2;
+  x := -8;
+  y := FLT(x);
+  z := FLT(w)
+END
+END FLTTest.
+```
+
+Realizando o "typecasting" em C:
+
+
+```sh
+#include <math.h>
+#include <stdio.h>
+#include <stdbool.h>
+
+int x, w;
+float y, z;
+
+int main() {
+    w = 2;
+    x = -8;
+    y = (float)x; //typecasting
+    z = (float)w; //typecasting
+}
+```
