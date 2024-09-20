@@ -1,0 +1,55 @@
+## Histórico de versões
+
+<table>
+    <thead>
+        <th style="width: 25%;">
+            Data
+        </th>
+        <th style="width: 25%;">
+            Versão
+        </th>
+        <th style="width: 25%;">
+            Descrição
+        </th>
+        <th style="width: 25%;">
+            Participantes
+        </th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+                21/12/2023
+            </td>
+            <td>
+                1.0
+            </td>
+            <td>
+- Refatoração na tradução do CCodeGen.scala <br>
+- Correção de bugs (break e indentação). <br>
+- Otimização de código. <br>
+- Alteração na utilização das listas (lista[0] -> lista.head). <br>
+- Refatoração de 18 testes afetados por bugs no CCodeGen.scala. <br>
+- Corrigida a formatação de código em C. <br>
+            </td>
+            <td>
+                Gabriel Nascimento <br> Lucas de Melo Rodrigues de Barros. </td>
+        </tr>
+        <tr>
+            <td>
+                22/09/2024
+            </td>
+            <td>
+                2.0
+            </td>
+            <td>
+               - Revisar a tradução de `for statements` e resolver os testes `pgNormal` e `pgNew` <br> 
+- Revisar a tradução de parênteses e resolver o teste Progressão aritmética<br> 
+- Implementar a atribuição de ponteiros<br> 
+- Implementar a tradução de funções lambda<br> 
+- Adicionar códigos em C para testes (alguns testes não têm o código em C para comparar)<br> 
+            </td>
+            <td>
+                Lurian Correia Lima <br> Marcus Emanuel Carvalho Tenedini de Freitas <br> Laryssa de Oliveira Ferreira <br> João Davi Ribeiro Tavares Leite <br> Tiago Cabral de Faria <br> Victor de Andrade.
+            </td>
+    </tbody>
+</table>
