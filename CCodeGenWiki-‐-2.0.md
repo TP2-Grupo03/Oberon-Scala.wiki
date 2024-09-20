@@ -1,4 +1,4 @@
-## Histórico de versões
+## Histórico de Versões
 
 <table>
     <thead>
