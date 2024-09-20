@@ -1,3 +1,3 @@
-<h2>Oberon-Scala<h2> 
+<h2>Wiki do Projeto<h2> 
 
-<h4>Wiki do Projeto<h4>
+Bem-vindo(a)! Aqui você encontrará informações importantes sobre o projeto.
