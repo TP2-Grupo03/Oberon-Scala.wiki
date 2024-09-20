@@ -1,1 +1,1 @@
-Welcome to the Oberon-Scala wiki!
+Bem-vindo(a)! Aqui você encontrará informações importantes sobre o projeto.
