@@ -34,8 +34,6 @@ END
 END ABSTest.
 ```
 
-Descrição: _Teste em Oberon de uma função que retorna o valor absoluto de um número_
-
 ```sh
 #include <math.h>
 #include <stdio.h>
@@ -49,5 +47,3 @@ int main() {
     z = abs(y);
 }
 ```
-
-Descrição: _Tradução em C que retorna o valor absoluto de um número_
