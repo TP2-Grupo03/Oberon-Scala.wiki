@@ -32,7 +32,7 @@
 - Corrigida a formatação de código em C. <br>
             </td>
             <td>
-                Gabriel Nascimento <br> Lucas de Melo Rodrigues de Barros. </td>
+                Gabriel Nascimento (190107111) <br> Lucas de Melo Rodrigues de Barros (180022539) </td>
         </tr>
         <tr>
             <td>
@@ -49,7 +49,7 @@
 - Adicionar códigos em C para testes (alguns testes não têm o código em C para comparar)<br> 
             </td>
             <td>
-                Lurian Correia Lima <br> Marcus Emanuel Carvalho Tenedini de Freitas <br> Laryssa de Oliveira Ferreira <br> João Davi Ribeiro Tavares Leite <br> Tiago Cabral de Faria <br> Victor de Andrade.
+                Lurian Correia Lima (222005395) <br> Marcus Emanuel Carvalho Tenedini de Freitas (222025960) <br> Laryssa de Oliveira Ferreira (222005386) <br> João Davi Ribeiro Tavares Leite (222001322) <br> Tiago Cabral de Faria (160146712)<br> Victor de Andrade (222001378)
             </td>
     </tbody>
 </table>
