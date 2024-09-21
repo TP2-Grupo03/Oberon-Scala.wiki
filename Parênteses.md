@@ -21,7 +21,7 @@ END
 
 END pa.
 ```
-Trata-se de uma Progressão Aritmética (PA).
+Que é de uma Progressão Aritmética (PA).
 O resultado final deve ser um programa em C, que também preserve os parênteses, respeitando a ordem de precedência dos operadores, como no codigo abaixo:
 
 ```
