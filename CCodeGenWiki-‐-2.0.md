@@ -32,7 +32,9 @@
 - Corrigida a formatação de código em C. <br>
             </td>
             <td>
-                Gabriel Nascimento (190107111) <br> Lucas de Melo Rodrigues de Barros (180022539) </td>
+Gabriel Nascimento - 19/0107111 <br>
+Lucas de Melo Rodrigues de Barros - 18/0022539
+            </td>
         </tr>
         <tr>
             <td>
@@ -42,14 +44,20 @@
                 2.0
             </td>
             <td>
-- Revisando a tradução de 'for statements' e resolvendo os testes 'pgNormal' e 'pgNew'; <br> 
-- Revisando a tradução de parênteses e resolvendo o teste de progressão aritmética; <br> 
-- Implementando a atribuição de ponteiros; <br> 
-- Implementando a tradução de funções lambda; <br> 
-- Adicionando códigos em C para testes (alguns testes não possuem o código em C para comparação). <br> 
+- Revisando a tradução de 'for statements' e resolvendo os testes 'pgNormal' e 'pgNew'; <br>
+- Revisando a tradução de parênteses e resolvendo o teste de progressão aritmética; <br>
+- Implementando a atribuição de ponteiros; <br>
+- Implementando a tradução de funções lambda; <br>
+- Adicionando códigos em C para testes (alguns testes não possuem o código em C para comparação).
             </td>
             <td>
-                Lurian Correia Lima (222005395) <br> Marcus Emanuel Carvalho Tenedini de Freitas (222025960) <br> Laryssa de Oliveira Ferreira (222005386) <br> João Davi Ribeiro Tavares Leite (222001322) <br> Tiago Cabral de Faria (160146712) <br> Victor de Andrade (222001378)
+João Davi Ribeiro Tavares Leite - 22/2001322. <br>
+Laryssa de Oliveira Ferreira - 22/2005386. <br>
+Luana Pinho Torres - 22/2011623. <br>
+Lurian Correia Lima - 22/2005395. <br>
+Marcus Emanuel Carvalho Tenedini de Freitas - 22/2025960. <br>
+Tiago Cabral de Faria - 16/0146712. <br>
+Victor de Andrade - 22/2001378.
             </td>
     </tbody>
 </table>
