@@ -36,7 +36,7 @@ Structure and union member access through pointer <br>
 Compound literal(C99) <br>
             </td>
             <td>
-                Gabriel Nascimento (190107111) <br> Lucas de Melo Rodrigues de Barros (180022539) </td>
+                Left-to-right
         </tr>
         <tr>
             <td>
