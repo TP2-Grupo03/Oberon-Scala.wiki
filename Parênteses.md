@@ -24,7 +24,7 @@
                 [] <br>
                 . <br>
                 -> <br>
-                (type){list}
+                - (type){list}
             </td>
             <td>
 - Incremento e decremento de sufixo/pós-fixo <br>
