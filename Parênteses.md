@@ -51,6 +51,15 @@ int main() {
 }
 ```
 
+Um problema comum, no entanto, os parênteses não são diretamente representados na AST (Abstract Syntax Tree). Por exemplo, considere a expressão abaixo:
+
+![](https://imgur.com/a/3nb6Atd)
+
+Aqui, a expressão não leva em conta a ordem de precedência. No fluxo natural, a multiplicação seria executada antes da adição. Para refletir isso corretamente na AST, os nós precisam ser reorganizados. É necessário ajustar a árvore para que os nós da adição apareçam mais abaixo, pois, na execução, quanto mais baixo o nó na árvore, mais cedo a operação será realizada.
+
+Após essa reorganização, a multiplicação, que antes era executada primeiro, passa a ser a última operação a ser realizada. A sub-árvore correspondente à adição será processada antes da multiplicação:
+
+[imagem]
 
 
 ### C Operator Precedence
