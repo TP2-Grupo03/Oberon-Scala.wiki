@@ -36,7 +36,7 @@ Structure and union member access through pointer <br>
 Compound literal(C99) <br>
             </td>
             <td>
-                esquerda-direita
+                esquerda->direita
         </tr>
         <tr>
             <td>
