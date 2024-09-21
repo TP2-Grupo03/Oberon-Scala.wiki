@@ -19,10 +19,15 @@
     <tbody>
         <tr>
             <td>
-                21/12/2023
+                1
             </td>
             <td>
-                1
+                ++ --
+                ()
+                []
+                .
+                ->
+                (type){list}
             </td>
             <td>
 - Refatoração na tradução do CCodeGen.scala; <br>
