@@ -57,8 +57,11 @@ Um problema comum, no entanto, os parênteses não são diretamente representado
 
 No primeiro caso a expressão leva em conta a ordem de precedência natural, a multiplicação seria executada antes da adição. Para refletir isso corretamente na AST, os nós precisam ser reorganizados. É necessário ajustar a árvore para que os nós da adição apareçam mais abaixo, pois, na execução, quanto mais baixo o nó na árvore, mais cedo a operação será realizada.
 
-Após essa reorganização, a multiplicação, que antes era executada primeiro, passa a ser a última operação a ser realizada (segundo caso). A sub-árvore correspondente à adição será processada antes da multiplicação
+Após essa reorganização, a multiplicação, que antes era executada primeiro, passa a ser a última operação a ser realizada (segundo caso). A sub-árvore correspondente à adição será processada antes da multiplicação.
 
+Agora, para tratar esse comportamento, analisamos a AST e buscamos uma maneira de identificar os pontos corretos para inserir parênteses. Para isso, é necessário modificar a função responsável pela geração das expressões, que, neste caso, é a função GXP. A estratégia para essa função é a seguinte:
+
+Com a documentação de C para inspiração, onde as operações são numeradas de acordo com a sua precedência. A ordem de precedência é decrescente, ou seja, expressões com numeração menor têm prioridade sobre aquelas com numeração maior, como na tabela abaixo:
 
 ### C Operator Precedence
 
