@@ -74,7 +74,7 @@ notas* b;
 int main() {}
 ```
 
-A função declareVars é utilizada para declarar as variáveis no programa em C. Essa função recebe uma lista de variáveis lidas do programa em Oberon, uma lista de tipos definidos pelo usuário e o tamanho da indentação. Segue a mesma abaixo:
+A função **declareVars** é utilizada para declarar as variáveis no programa em C. Essa função recebe uma lista de variáveis lidas do programa em Oberon, uma lista de tipos definidos pelo usuário e o tamanho da indentação. Segue a mesma abaixo:
 
 ```
 def declareVars(
@@ -130,7 +130,7 @@ def declareVars(
 
 A lógica dessa função começa analisando os tipos nativos da linguagem C. Um filtro e um mapeamento são realizados na lista de variáveis para traduzir os tipos para os nativos do C. Se uma variável não estiver entre esses tipos nativos, a função explora outros tipos, como arrays, até chegar aos ponteiros.
 
-A implementação é similar a funções anteriores, com a utilização de uma função auxiliar chamada getPointerType. Essa função realiza um "pattern match" para identificar o tipo de ponteiro e relacioná-lo aos tipos definidos pelo usuário, além de tratar dos ponteiros para tipos nativos.
+A implementação é similar a funções anteriores, com a utilização de uma função auxiliar chamada **getPointerType**. Essa função realiza um "pattern match" para identificar o tipo de ponteiro e relacioná-lo aos tipos definidos pelo usuário, além de tratar dos ponteiros para tipos nativos.
 
 ```
 def getPointerType(pointerType: Type, userTypes: List[UserDefinedType]): String = {
@@ -155,7 +155,7 @@ def getPointerType(pointerType: Type, userTypes: List[UserDefinedType]): String 
   }
 ```
 
-A lógica é semelhante à função getCtype, que auxilia na declaração dos ponteiros.
+A lógica é semelhante à função **getCtype**, que auxilia na declaração dos ponteiros.
 
 ```
  def getCType(variableType: Type, userTypes: List[UserDefinedType]): String = {
