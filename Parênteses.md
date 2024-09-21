@@ -22,12 +22,12 @@
                 1
             </td>
             <td>
-                ++ --
-                ()
-                []
-                .
-                ->
-                (type){list}
+                ++ --; <br>
+                (); <br>
+                []; <br>
+                .; <br>
+                ->; <br>
+                (type){list}; <br>
             </td>
             <td>
 - Refatoração na tradução do CCodeGen.scala; <br>
