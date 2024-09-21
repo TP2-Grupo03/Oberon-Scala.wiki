@@ -207,3 +207,64 @@ Com a documentação de C para inspiração, onde as operações são numeradas 
         </tr>
     </tbody>
 </table>
+
+Aplicando a lógica semelhante para determinar a precedência das operações no nosso sistema. Definiremos uma função que atribui um valor de precedência a cada operação. O caso base, por exemplo, envolve variáveis, constantes ou chamadas de função, que terão a prioridade máxima.
+
+Em outros casos, a função verifica a ordem de prioridade entre as operações nativas. Abaixo está a ordem esperada de precedência:
+
+O operador NOT tem a maior precedência.
+Em seguida, vêm as operações de multiplicação, divisão e módulo.
+Posteriormente, adição e subtração.
+E por fim, as operações lógicas, como AND e OR.
+A documentação de C que usamos como base segue uma estrutura semelhante.
+
+Ao atribuir os números de precedência, será possível analisar a AST e determinar onde os parênteses devem ser inseridos. Para isso, verificaremos a precedência do operador atual e compararemos com as expressões à esquerda e à direita. Se uma dessas expressões tiver um valor de precedência maior, um parêntese será necessário.
+
+A função responsável por essa análise obtém a numeração do nó raiz (pai) e compara com o nó atual. Se a numeração for maior, os parênteses são inseridos; caso contrário, a expressão é mantida sem parênteses, respeitando a ordem natural.
+
+Após essa análise para todas as operações, podemos gerar o código final respeitando a ordem de precedência. Isso vale também para operações lógicas, onde esperamos que os parênteses sejam corretamente representados, como no seguinte exemplo:
+
+```
+MODULE logic;
+
+VAR
+    numero : INTEGER;
+BEGIN
+ numero := 11;
+ IF (numero >= 10 && numero <= 20 && (numero = 5  || numero = 10))
+ THEN
+    write(1)
+ ELSIF (~ (numero = 5 || numero = 10))
+ THEN 
+    write(0)
+ END
+END
+
+END logic.
+```
+
+Onde o código gerado deve ser semelhante a esse:
+
+```
+#include <math.h>
+#include <stdio.h>
+#include <stdbool.h>
+#include <stdlib.h>
+
+
+int numero;
+
+
+int main() {
+    numero = 11;
+    if (numero >= 10 && numero <= 20 && (numero == 5 || numero == 10)) {
+        printf("%d\n", 1);
+    } else {
+        if (!(numero == 5 || numero == 10)) {
+            printf("%d\n", 0);
+        }
+    }
+}
+```
+
+Por fim, ao executar os testes, verificamos se o programa gerado em C mantém a tradução correta dos parênteses. E com isso todos os testes atuais passaram, indicando que a tradução dos parênteses está funcionando conforme o esperado.
