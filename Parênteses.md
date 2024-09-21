@@ -1,4 +1,4 @@
-Espera-se ter um programa como o seguinte:
+Espera-se que um programa como o seguinte:
 
 ```MODULE pa;
 
