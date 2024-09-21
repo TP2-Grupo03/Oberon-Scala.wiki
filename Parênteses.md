@@ -22,7 +22,7 @@
                 21/12/2023
             </td>
             <td>
-                1.0
+                1
             </td>
             <td>
 - Refatoração na tradução do CCodeGen.scala; <br>
