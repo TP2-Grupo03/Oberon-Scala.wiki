@@ -27,12 +27,12 @@
                 (type){list}
             </td>
             <td>
-                Suffix/postfix increment and decrement <br>
-                Function call <br>
-                Array subscripting <br>
-                Structure and union member access <br>
-                Structure and union member access through pointer <br>
-                Compound literal (C99)
+Incremento e decremento de sufixo/pós-fixo <br>
+Chamada de função <br>
+Subscrição de matriz <br>
+Acesso a estrutura e membro de união <br>
+Acesso a estrutura e membro de união por meio de ponteiro <br>
+Literal composto (C99)
             </td>
             <td>esquerda -> direita</td>
         </tr>
