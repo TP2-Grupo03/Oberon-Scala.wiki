@@ -1,3 +1,53 @@
+Espera-se ter um programa como o seguinte:
+
+`MODULE pa;
+
+VAR
+    an, d, n, z, pa : INTEGER;
+
+BEGIN
+    an := 2;
+    d := 3;
+    z := 5;
+    n := 1;
+    REPEAT
+        pa := an + (n - 1) * d;
+        write(pa);
+        INC(n)
+    UNTIL (n <= z)
+
+END
+
+END pa.`
+Trata-se de uma Progressão Aritmética (PA).
+O resultado final deve ser um programa em C, que também preserve os parênteses, respeitando a ordem de precedência dos operadores, como no codigo abaixo:
+
+`#include <math.h>
+#include <stdio.h>
+#include <stdbool.h>
+#include <stdlib.h>
+
+
+int an, d, n, z, pa;
+
+
+int main() {
+    an = 2;
+    d = 3;
+    z = 5;
+    n = 1;
+    while (true) {
+        pa = an + (n - 1) * d;
+        printf("%d\n", pa);
+        n = n + 1;
+        if (n <= z) {
+            break;
+        }
+    }
+}`
+
+
+
 ## C Operator Precedence
 
 <table>
