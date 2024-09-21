@@ -1,17 +1,17 @@
-# Operator precedence
+# Procedencia de operadores
 <table>
     <thead>
         <th style="width: 25%;">
-            Precedence
+            Procedencia
         </th>
         <th style="width: 30%;">
-            Operator
+            Operador
         </th>
         <th style="width: 25%;">
-            Description
+            Descrição
         </th>
         <th style="width: 25%;">
-            Associativity
+            Associotividade
         </th>
     </thead>
     <tbody>
@@ -36,7 +36,7 @@ Structure and union member access through pointer <br>
 Compound literal(C99) <br>
             </td>
             <td>
-                Left-to-right
+                esquerda-direita
         </tr>
         <tr>
             <td>
