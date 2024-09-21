@@ -22,15 +22,20 @@
                 1
             </td>
             <td>
-                ++ -- <br> () <br> [] <br> . <br> -> <br> (type){list} <br>
+++ -- <br>
+() <br>
+[] <br>
+. <br>
+-> <br>
+(type){list} <br>
             </td>
             <td>
-- Refatoração na tradução do CCodeGen.scala; <br>
-- Correção de bugs (break e indentação); <br>
-- Otimização de código; <br>
-- Alteração na utilização das listas (lista[0] -> lista.head); <br>
-- Refatoração de 18 testes afetados por bugs no CCodeGen.scala; <br>
-- Corrigida a formatação de código em C. <br>
+Suffix/postfix increment and decrement <br>
+Function call <br>
+Array subscripting <br>
+Structure and union member access <br>
+Structure and union member access through pointer <br>
+Compound literal(C99) <br>
             </td>
             <td>
                 Gabriel Nascimento (190107111) <br> Lucas de Melo Rodrigues de Barros (180022539) </td>
