@@ -1,7 +1,7 @@
 # Procedencia de operadores
 <table>
     <thead>
-        <th style="width: 10%;">
+        <th style="width: 10%">
             Procedencia
         </th>
         <th style="width: 40%;">
