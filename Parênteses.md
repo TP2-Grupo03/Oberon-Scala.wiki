@@ -1,6 +1,4 @@
-# Parênteses
-## Histórico de Versões
-
+# Operator precedence
 <table>
     <thead>
         <th style="width: 25%;">
