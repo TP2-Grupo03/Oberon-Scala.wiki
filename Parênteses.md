@@ -4,7 +4,7 @@
         <th style="width: 10%;">
             Procedencia
         </th>
-        <th style="width: 30%;">
+        <th style="width: 40%;">
             Operador
         </th>
         <th style="width: 25%;">
