@@ -1,40 +1,142 @@
-1. <table>
+<table>
     <thead>
         <tr>
-            <th style="width: 10%;">
-                Procedência
-            </th>
-            <th style="width: 40%;">
-                Operador
-            </th>
-            <th style="width: 25%;">
-                Descrição
-            </th>
-            <th style="width: 25%;">
-                Associatividade
-            </th>
+            <th>Precedence</th>
+            <th>Operator</th>
+            <th>Description</th>
+            <th>Associativity</th>
         </tr>
     </thead>
     <tbody>
         <tr>
             <td>1</td>
             <td>
-                - ++ -- <br>
-                - () <br>
-                - [] <br>
-                - . <br>
-                - -> <br>
-                - (type){list}
+                ++ -- <br>
+                () <br>
+                [] <br>
+                . <br>
+                -> <br>
+                (type){list}
             </td>
             <td>
-- Incremento e decremento de sufixo/pós-fixo <br>
-- Chamada de função <br>
-- Subscrição de matriz <br>
-- Acesso a estrutura e membro de união <br>
-- Acesso a estrutura e membro de união por meio de ponteiro <br>
-- Literal composto (C99)
+                Suffix/postfix increment and decrement <br>
+                Function call <br>
+                Array subscripting <br>
+                Structure and union member access <br>
+                Structure and union member access through pointer <br>
+                Compound literal (C99)
             </td>
-            <td>esquerda -> direita</td>
+            <td>Left-to-right</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>
+                ++ -- <br>
+                + - <br>
+                ! ~ <br>
+                (type) <br>
+                * <br>
+                & <br>
+                sizeof <br>
+                _Alignof
+            </td>
+            <td>
+                Prefix increment and decrement <br>
+                Unary plus and minus <br>
+                Logical NOT and bitwise NOT <br>
+                Cast <br>
+                Indirection (dereference) <br>
+                Address-of <br>
+                Size-of <br>
+                Alignment requirement (C11)
+            </td>
+            <td>Right-to-left</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>* / %</td>
+            <td>Multiplication, division, and remainder</td>
+            <td>Left-to-right</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>+ -</td>
+            <td>Addition and subtraction</td>
+            <td>Left-to-right</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>&lt;&lt; &gt;&gt;</td>
+            <td>Bitwise left shift and right shift</td>
+            <td>Left-to-right</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>&lt; &lt;= <br>&gt; &gt;=</td>
+            <td>
+                For relational operators &lt; and &lt;= respectively <br>
+                For relational operators &gt; and &gt;= respectively
+            </td>
+            <td>Left-to-right</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>== !=</td>
+            <td>For relational = and != respectively</td>
+            <td>Left-to-right</td>
+        </tr>
+        <tr>
+            <td>8</td>
+            <td>&</td>
+            <td>Bitwise AND</td>
+            <td>Left-to-right</td>
+        </tr>
+        <tr>
+            <td>9</td>
+            <td>^</td>
+            <td>Bitwise XOR (exclusive or)</td>
+            <td>Left-to-right</td>
+        </tr>
+        <tr>
+            <td>10</td>
+            <td>|</td>
+            <td>Bitwise OR (inclusive or)</td>
+            <td>Left-to-right</td>
+        </tr>
+        <tr>
+            <td>11</td>
+            <td>&&</td>
+            <td>Logical AND</td>
+            <td>Left-to-right</td>
+        </tr>
+        <tr>
+            <td>12</td>
+            <td>||</td>
+            <td>Logical OR</td>
+            <td>Left-to-right</td>
+        </tr>
+        <tr>
+            <td>13</td>
+            <td>?:</td>
+            <td>Ternary conditional</td>
+            <td>Right-to-left</td>
+        </tr>
+        <tr>
+            <td>14</td>
+            <td>= <br> *= /= += -= <br> &= ^= |= <br> <<= >>=</td>
+            <td>
+                Simple assignment <br>
+                Assignment by sum and difference <br>
+                Assignment by product, quotient, and remainder <br>
+                Assignment by bitwise left shift and right shift
+            </td>
+            <td>Right-to-left</td>
+        </tr>
+        <tr>
+            <td>15</td>
+            <td>,</td>
+            <td>Comma</td>
+            <td>Left-to-right</td>
         </tr>
     </tbody>
 </table>
