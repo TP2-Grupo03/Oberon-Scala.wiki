@@ -63,7 +63,7 @@ Agora, para tratar esse comportamento, analisamos a AST e buscamos uma maneira d
 
 Com a documentação de C para inspiração, onde as operações são numeradas de acordo com a sua precedência. A ordem de precedência é decrescente, ou seja, expressões com numeração menor têm prioridade sobre aquelas com numeração maior, como na tabela abaixo:
 
-### C Operator Precedence
+**C Operator Precedence**
 
 <table>
     <thead>
