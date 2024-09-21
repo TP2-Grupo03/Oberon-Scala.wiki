@@ -6,7 +6,7 @@
         <th style="width: 25%;">
             Precedence
         </th>
-        <th style="width: 25%;">
+        <th style="width: 30%;">
             Operator
         </th>
         <th style="width: 25%;">
