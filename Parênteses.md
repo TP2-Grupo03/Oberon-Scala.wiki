@@ -1,6 +1,7 @@
 Espera-se que um programa como o seguinte:
 
-```MODULE pa;
+```
+MODULE pa;
 
 VAR
     an, d, n, z, pa : INTEGER;
