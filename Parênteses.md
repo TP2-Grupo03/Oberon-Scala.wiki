@@ -1,6 +1,6 @@
 Espera-se ter um programa como o seguinte:
 
-`MODULE pa;
+```MODULE pa;
 
 VAR
     an, d, n, z, pa : INTEGER;
@@ -18,11 +18,11 @@ BEGIN
 
 END
 
-END pa.`
+END pa.```
 Trata-se de uma Progressão Aritmética (PA).
 O resultado final deve ser um programa em C, que também preserve os parênteses, respeitando a ordem de precedência dos operadores, como no codigo abaixo:
 
-`#include <math.h>
+```#include <math.h>
 #include <stdio.h>
 #include <stdbool.h>
 #include <stdlib.h>
@@ -44,7 +44,7 @@ int main() {
             break;
         }
     }
-}`
+}```
 
 
 
