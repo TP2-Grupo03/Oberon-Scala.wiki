@@ -44,11 +44,11 @@ Lucas de Melo Rodrigues de Barros - 18/0022539
                 2.0
             </td>
             <td>
-- Revisando a tradução de 'for statements' e resolvendo os testes 'pgNormal' e 'pgNew'; <br>
-- Revisando a tradução de parênteses e resolvendo o teste de progressão aritmética; <br>
-- Implementando a atribuição de ponteiros; <br>
-- Implementando a tradução de funções lambda; <br>
-- Adicionando códigos em C para testes (alguns testes não possuem o código em C para comparação).
+- Revisão da tradução de 'for statements' e resolvendo os testes 'pgNormal' e 'pgNew'; <br>
+- Revisão da tradução de parênteses e resolvendo o teste de progressão aritmética; <br>
+- Implementação da atribuição de ponteiros; <br>
+- Implementação da tradução de funções lambda; <br>
+- Adição de códigos em C para testes (alguns testes não possuiam o código em C para comparação).
             </td>
             <td>
 João Davi Ribeiro Tavares Leite - 22/2001322. <br>
