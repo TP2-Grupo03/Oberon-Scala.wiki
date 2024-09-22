@@ -8,7 +8,7 @@ Em referência à excelente [documentação](https://github.com/TP2-Grupo03/Ober
 3. [Funções Nativas do Oberon](https://github.com/TP2-Grupo03/Oberon-Scala/wiki/Fun%C3%A7%C3%B5es-Nativas-do-Oberon#tradu%C3%A7%C3%A3o-em-linguagem-c)
 4. [Tradução de Parênteses](https://github.com/TP2-Grupo03/Oberon-Scala/wiki/Par%C3%AAnteses)
 5. [Declaração de Ponteiros](https://github.com/TP2-Grupo03/Oberon-Scala/wiki/Ponteiros)
-6. [Testes adicionados]()
+6. [Testes adicionados](https://github.com/TP2-Grupo03/Oberon-Scala/wiki/Testes-Adicionados)
 7. [Melhorias e Bugs - Projetos Futuros]()
 
 
