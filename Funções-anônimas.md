@@ -8,12 +8,12 @@ Para criar a função em C, o gerador de código aproveita a estrutura que já e
 
 A função gerada é armazenada em uma lista chamada lambda functions, que vai sendo preenchida conforme novas funções são criadas. O código gerado em C utiliza essa lista para garantir que todas as funções anônimas do código Oberon sejam declaradas corretamente em C, mesmo que tenham sido definidas em diferentes partes do código original.
 
-### Exemplo:
+**Exemplo 1**:
 
 ```
  x = (a:INTEGER) => a + 10 
 ```
-Que após a tradução deve gerar um código parecido como esse:
+Que após a tradução deve gerar um código parecido com esse:
 
 ```
 int x(int a){
@@ -24,20 +24,27 @@ y = 10;
 x(y)
 ```
 
-No entanto, há uma limitação atual: a tradução de funções anônimas como constantes em Oberon é implementada, mas ainda não se trata adequadamente de casos onde a função anônima é chamada diretamente no código, sem estar vinculada a uma constante. Para resolver isso, será necessário ajustar o gerador de código para diferenciar esses casos, inserindo uma verificação condicional no processo de geração de expressões lambda.
+No entanto, há uma limitação atual: a tradução de funções anônimas como constantes em Oberon é implementada, mas ainda não trata adequadamente de casos onde a função anônima é chamada diretamente no código, sem estar vinculada a uma constante. Para resolver isso, será necessário ajustar o gerador de código para diferenciar esses casos, inserindo uma verificação condicional no processo de geração de expressões lambda. Como no caso abaixo:
 
-[imagem: exemplo de código Oberon com função anônima vinculada a constante]
+```
+MODULE Exemplo;
 
-Nos testes realizados, os casos onde funções anônimas são declaradas como constantes funcionaram corretamente. O código em C gerado inclui as funções com nomes genéricos, como λ0 e λ1, sem problemas de compilação ou execução, mesmo quando as funções são processadas antes de serem totalmente declaradas, graças ao pré-processamento.
+VAR
+  resultado: INTEGER;
 
-[imagem: exemplo de código C gerado a partir do Oberon]
+BEGIN
+  resultado := PROCEDURE (a: INTEGER): INTEGER
+    BEGIN
+      RETURN a + 10
+    END (5);
+  (* O valor de "resultado" será 15, pois a função anônima é chamada diretamente com o valor 5 *)
+END Exemplo.
+```
+
+Nos testes realizados, os casos onde funções anônimas são declaradas como constantes funcionaram corretamente. O código em C gerado inclui as funções com nomes genéricos, como λ0 e λ1, sem problemas de compilação ou execução, mesmo quando as funções são processadas antes de serem totalmente declaradas, graças ao pré-processamento, como no exemplo 1.
 
 Em outros testes, onde funções anônimas sem argumentos foram usadas, o tipo retornado foi corretamente identificado como int, conforme esperado. Entretanto, problemas surgiram ao tentar lidar com tipos definidos pelo usuário e com a tradução de tipos lambda mais complexos. Esse problema está relacionado ao gerador de tipos do código em C, que não reconhece corretamente tipos definidos pelo usuário no caso de funções anônimas. Isso gera uma exceção durante o processo de compilação.
 
-[imagem: diagrama da hierarquia de tipos retornados]
-
 Embora grande parte das funções anônimas tenha sido corretamente traduzida para C, ainda existem algumas exceções que precisam ser tratadas em trabalhos futuros, especialmente relacionados à tradução de tipos mais complexos e à manipulação de lambdas fora de constantes. Esses ajustes garantirão uma implementação mais robusta e completa da tradução de funções anônimas de Oberon para C.
 
-Por fim, há a necessidade de otimizar o código gerado para casos em que funções anônimas são chamadas diretamente no corpo do código, e não apenas como constantes. Isso será um desafio a ser enfrentado por futuros desenvolvedores que aprimorarem essa implementação.
-
-[imagem: exemplo de erro no código ao lidar com tipos lambda complexos]
+Por fim, há a necessidade de otimizar o código gerado para casos em que funções anônimas são chamadas diretamente no corpo do código, e não apenas como constantes. Isso será um desafio a ser enfrentado no futuros por outros grupos que aprimorarem essa implementação.
