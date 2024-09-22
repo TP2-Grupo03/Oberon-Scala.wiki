@@ -1,6 +1,6 @@
 # Bem vindos ao CCodeGenWiki2.0! 🌟🚀
 
-Em referência à excelente documentação realizada para a **tradução de código Oberon para C** na versão 12/2023, nós, integrantes do grupo 03 da turma TP2 em 2024 buscamos **contribuir para a escalabilidade do repositório** e deixar claras as melhorias para projetos futuros.
+Em referência à excelente [documentação](https://github.com/TP2-Grupo03/Oberon-Scala/wiki) realizada para a **tradução de código Oberon para C** na versão 12/2023, nós, integrantes do grupo 03 da turma TP2 em 2024 buscamos **contribuir para a escalabilidade do repositório** e deixar claras as melhorias para projetos futuros.
 
 
 1. [Histórico de Versões](https://github.com/TP2-Grupo03/Oberon-Scala/wiki/CCodeGenWiki-%E2%80%90-2.0)
