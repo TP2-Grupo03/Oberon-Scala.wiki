@@ -22,7 +22,6 @@ Em referência à excelente [documentação](https://github.com/TP2-Grupo03/Ober
 | **Laryssa de Oliveira Ferreira - 22/2005386** | **Tiago Cabral de Faria - 16/0146712** | **Victor de Andrade - 22/2001378** |
 |:-------------------:|:-------------------:|:-------------------:|
 
-
-
+[![contributions welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](https://github.com/TP2-Grupo03/Oberon-Scala/pulls)
 
 
