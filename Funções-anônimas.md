@@ -8,7 +8,7 @@ Para criar a função em C, o gerador de código aproveita a estrutura que já e
 
 A função gerada é armazenada em uma lista chamada lambda functions, que vai sendo preenchida conforme novas funções são criadas. O código gerado em C utiliza essa lista para garantir que todas as funções anônimas do código Oberon sejam declaradas corretamente em C, mesmo que tenham sido definidas em diferentes partes do código original.
 
-###Exemplo:
+### Exemplo:
 
 ```
  x = (a:INTEGER) => a + 10 
